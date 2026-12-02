@@ -15,13 +15,6 @@ Le jeu reprend les règles de base du Shifoumi :
 - Ciseaux bat Papier
 - Papier bat Pierre
 
-Mais il ajoute une dimension plus “ultimate” :
-- niveaux progressifs,
-- différents modes de jeu,
-- animations ou effets visuels,
-- score, partie rapide, mode solo ou multijoueur,
-- bonus/atouts selon les variantes du jeu.
-
 ---
 
 ## ✨ Fonctionnalités
@@ -29,11 +22,10 @@ Mais il ajoute une dimension plus “ultimate” :
 - Interface simple et fluide
 - Système de score
 - Plusieurs rounds
-- Modes solo / IA / multijoueur
+- Modes solo
 - Animations visuelles
 - Détection du gagnant à chaque manche
-- Possibilité d’ajouter des règles avancées ou des pouvoirs spéciaux
-- Responsive design (si projet web)
+- Responsive design
 
 ---
 
@@ -51,10 +43,6 @@ Le gagnant est déterminé selon la règle classique :
 - Ciseaux > Papier
 - Papier > Pierre
 
-En mode “Ultimate”, il peut être ajouté :
-- un système de combo,
-- des bonus aléatoires,
-- des rounds à élimination,
-- ou des règles bonus personnalisées.
+
 
 
